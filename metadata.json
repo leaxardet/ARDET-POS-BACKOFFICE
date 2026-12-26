@@ -1,0 +1,6 @@
+{
+  "name": "ARDET",
+  "description": "ARDET — Integrated Point of Sale and Backoffice business management system for UMKM F&B.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
